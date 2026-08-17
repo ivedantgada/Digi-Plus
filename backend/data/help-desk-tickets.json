@@ -1,0 +1,86 @@
+[
+  {
+    "title": "VPN disconnects every 10 minutes on WFH",
+    "description": "The VPN client drops out repeatedly while working from home. The user reconnects and it fails again after a few minutes.",
+    "resolution": "Updated the VPN client and switched the user to the nearest regional gateway. Persistent disconnects stopped after the client cache was cleared.",
+    "category": "Network",
+    "priority": "high"
+  },
+  {
+    "title": "Can't access shared drive after password reset",
+    "description": "After resetting the password, the shared drive stopped mounting and the error says access denied.",
+    "resolution": "Re-synced the account permissions and asked the user to re-authenticate the mapped drive. Access restored.",
+    "category": "Access",
+    "priority": "medium"
+  },
+  {
+    "title": "Laptop battery drains in under an hour",
+    "description": "The laptop battery is dropping from 100% to 20% very quickly during normal browser and email usage.",
+    "resolution": "Reduced background startup apps and replaced the worn battery. Battery life returned to expected range.",
+    "category": "Hardware",
+    "priority": "high"
+  },
+  {
+    "title": "Email attachments fail to upload in Outlook",
+    "description": "Users can compose emails but attachments are stuck on upload and eventually fail.",
+    "resolution": "Cleared the Outlook cache and repaired the mailbox profile. Attachment uploads succeeded afterward.",
+    "category": "Software",
+    "priority": "medium"
+  },
+  {
+    "title": "Multi-factor login code never arrives",
+    "description": "The user can enter username and password, but the MFA code does not show up by email or SMS.",
+    "resolution": "Verified the MFA contact details, re-enrolled the account, and confirmed the delivery provider was healthy.",
+    "category": "Access",
+    "priority": "high"
+  },
+  {
+    "title": "Printer prints blank pages from Chrome",
+    "description": "Printing from browser pages produces blank sheets even though PDF printing works.",
+    "resolution": "Reset Chrome print settings and updated the printer driver. Browser printing returned to normal.",
+    "category": "Hardware",
+    "priority": "medium"
+  },
+  {
+    "title": "Application crashes on file export",
+    "description": "Exporting a report to CSV causes the desktop application to close without warning.",
+    "resolution": "Patched the export module and increased memory available to the process. The crash no longer occurs.",
+    "category": "Software",
+    "priority": "high"
+  },
+  {
+    "title": "Wi-Fi keeps reconnecting in conference room",
+    "description": "The device disconnects from Wi-Fi every few minutes in the main conference room only.",
+    "resolution": "Moved the access point channel and reduced interference from nearby equipment. Connectivity stabilized.",
+    "category": "Network",
+    "priority": "medium"
+  },
+  {
+    "title": "Shared calendar shows old meeting times",
+    "description": "Calendar invites are displaying the wrong timezone after a recent laptop update.",
+    "resolution": "Corrected the timezone settings in the calendar profile and re-synced the mailbox.",
+    "category": "Software",
+    "priority": "low"
+  },
+  {
+    "title": "Account locked after too many failed logins",
+    "description": "The user tried the wrong password several times and now the account is locked out.",
+    "resolution": "Unlocked the account and confirmed the password reset flow. No further lockouts reported.",
+    "category": "Access",
+    "priority": "high"
+  },
+  {
+    "title": "Docking station does not detect external monitor",
+    "description": "The laptop connects to the dock, but the external display remains black.",
+    "resolution": "Re-seated the dock firmware and replaced the display cable. The monitor was detected again.",
+    "category": "Hardware",
+    "priority": "medium"
+  },
+  {
+    "title": "Browser tabs freeze after system update",
+    "description": "Chrome becomes unresponsive when several tabs are open after the latest OS patch.",
+    "resolution": "Cleared the browser profile cache and rolled back the conflicting extension. Freezing stopped.",
+    "category": "Software",
+    "priority": "low"
+  }
+]
